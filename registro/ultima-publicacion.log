@@ -1,13 +1,13 @@
-fecha: 2026-11-29T13:32:41Z
-commit: fbf573d0a5f76f782b58f8aad3ab39cd07838182
+fecha: 2026-12-01T13:27:50Z
+commit: b61892946d03391c16e08a0aed89098157df1fa4
 evento: push
-publicar: failure | setup: skipped | verificar: failure
-run: https://github.com/fernandomtzamx/fernandomartinez-content/actions/runs/46268002471
+publicar: success | setup: skipped | verificar: failure
+run: https://github.com/fernandomtzamx/fernandomartinez-content/actions/runs/46656325803
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Plan: publicar='content/blog/57-cuanto-cuesta-implementar-inteligencia-artificial.md ' setup='' verificar='1' info=''
+Plan: publicar='content/blog/58-ejemplos-de-inteligencia-artificial-en-empresas.md ' setup='' verificar='1' info=''
 ok    content/blog/12-teleton.md: 499 palabras, 1 fuentes
 ok    content/blog/13-5-pilares.md: 563 palabras, 0 fuentes
 ok    content/blog/14-que-es-inbound.md: 471 palabras, 0 fuentes
@@ -55,6 +55,7 @@ ok    content/blog/54-casos-de-uso-de-inteligencia-artificial-en-empresas.md: 15
 ok    content/blog/55-calidad-de-datos-para-inteligencia-artificial.md: 1452 palabras, 4 fuentes
 ok    content/blog/56-comprar-o-desarrollar-inteligencia-artificial.md: 1530 palabras, 4 fuentes
 ok    content/blog/57-cuanto-cuesta-implementar-inteligencia-artificial.md: 1591 palabras, 8 fuentes
+ok    content/blog/58-ejemplos-de-inteligencia-artificial-en-empresas.md: 1592 palabras, 7 fuentes
 ok    content/blog/6-lealtad.md: 455 palabras, 0 fuentes
 ok    content/blog/7-manifiesto.md: 892 palabras, 0 fuentes
 ok    content/blog/9-tolerancia.md: 433 palabras, 0 fuentes
@@ -76,26 +77,25 @@ ok    content/recursos/sumome.md: 161 palabras, 0 fuentes
 ok    content/recursos/twitter-summary-card.md: 197 palabras, 1 fuentes
 ok    content/recursos/website-preloader.md: 222 palabras, 1 fuentes
 
-61 archivos, 0 con errores
-Endpoint: https://fernandomartinez.mx/wp-json/ (HTTP 403)
-Métodos de autenticación anunciados: ninguno
-Servidor: cloudflare | via: - | cf-ray: sí
-  encabezado x-content-type-options: nosniff
-  encabezado x-frame-options: SAMEORIGIN
-  encabezado Cache-Control: private, no-cache, no-store, must-revalidate, max-age=0
-  encabezado cf-edge-cache: no-cache
-  encabezado cf-cache-status: DYNAMIC
-Respuesta con credencial real: 403 None
-Respuesta con contraseña falsa: 403 None
-DIAGNÓSTICO: el encabezado SÍ llega; la credencial real es la que falla (usuario o contraseña).
-  File "/home/runner/work/fernandomartinez-content/fernandomartinez-content/scripts/check_alt.py", line 39, in <module>
-    for c in wp.req("GET", "categories", params={"per_page": 100}):
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/fernandomartinez-content/fernandomartinez-content/scripts/publish.py", line 95, in req
-    raise RuntimeError(f"{method} {path} -> {r.status_code}: {r.text[:300]}")
-RuntimeError: GET categories -> 403: {
-	"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
-}
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 978, in json
-    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
-requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+62 archivos, 0 con errores
+Endpoint: https://fernandomartinez.mx/wp-json/ (HTTP 200)
+Métodos de autenticación anunciados: application-passwords
+Conectado como soporte (roles: administrator)
+  + etiqueta creada: ejemplos de inteligencia artificial en empresas
+  + etiqueta creada: empresas mexicanas
+  + etiqueta creada: casos de éxito
+  + etiqueta creada: IA generativa
+  + imagen subida: ejemplos-de-inteligencia-artificial-en-empresas.png (id 784)
+content/blog/58-ejemplos-de-inteligencia-artificial-en-empresas.md: post creada (future) id=785 https://www.fernandomartinez.mx/?p=785
+  seo: Ejemplos de IA en empresas mexicanas | Fernando Martínez
+
+- Imágenes que no tenían alt y se corrigieron: **0**
+
+## HTML publicado
+
+- Páginas revisadas: **73**
+- Imágenes revisadas: **468**
+- Sin alt: **0**
+## Páginas publicadas
+
+Problemas en páginas o referidos: 6. Externos con error: 25
