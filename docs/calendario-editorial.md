@@ -15,7 +15,7 @@ Publicadas antes de este calendario (21 oct a 18 nov 2026): entradas 47 a 52 de 
 | 2026-11-25 | miércoles | Calidad de datos para inteligencia artificial: qué necesitas antes de empezar | calidad-de-datos-para-inteligencia-artificial | calidad de datos para ia | crm-y-datos | publicado |
 | 2026-11-27 | viernes | Comprar o desarrollar inteligencia artificial: cómo decidir | comprar-o-desarrollar-inteligencia-artificial | comprar o desarrollar ia | ia-y-tecnologia | publicado |
 | 2026-11-30 | lunes | Cuánto cuesta implementar inteligencia artificial en una empresa | cuanto-cuesta-implementar-inteligencia-artificial | cuánto cuesta implementar inteligencia artificial | ia-y-tecnologia | publicado |
-| 2026-12-02 | miércoles | Ejemplos de inteligencia artificial en empresas mexicanas | ejemplos-de-inteligencia-artificial-en-empresas | ejemplos de inteligencia artificial en empresas | ia-y-tecnologia | por-escribir |
+| 2026-12-02 | miércoles | Ejemplos de inteligencia artificial en empresas mexicanas | ejemplos-de-inteligencia-artificial-en-empresas | ejemplos de inteligencia artificial en empresas | ia-y-tecnologia | publicado |
 | 2026-12-04 | viernes | Automatización de procesos con inteligencia artificial: guía para empresas | automatizacion-de-procesos-con-inteligencia-artificial | automatización de procesos con ia | ia-y-tecnologia | por-escribir |
 | 2026-12-07 | lunes | Qué es RAG en inteligencia artificial y para qué sirve | que-es-rag-inteligencia-artificial | qué es rag | ia-y-tecnologia | por-escribir |
 | 2026-12-09 | miércoles | Cómo evaluar un agente de IA antes de comprarlo | como-evaluar-un-agente-de-ia | evaluar agente de ia | ia-y-tecnologia | por-escribir |
