@@ -1,7 +1,7 @@
 # Prueba de redirecciones: Apache local con migracion/redirecciones.htaccess, destinos en https://www.fernandomartinez.mx
 
-- URLs viejas probadas: **610**
-- Correctas (301 a una página que responde 200, o URL que se conserva igual): **609**
+- URLs viejas probadas: **613**
+- Correctas (301 a una página que responde 200, o URL que se conserva igual): **612**
 - Para revisar: **1**
 - Sin equivalente o con error: **0**
 
@@ -16,7 +16,7 @@
 | https://www.fernandomartinez.mx/index.php?option=com_xmap&view=xml&id=1 | 200 | 0 |
 | https://www.fernandomartinez.mx/component/xmap/?view=xml&id=1 | 404 | 0 |
 | https://www.fernandomartinez.mx/index.php?option=com_jmap&view=sitemap&format=xml | 200 | 0 |
-| https://www.fernandomartinez.mx/post-sitemap.xml | 200 | 45 |
+| https://www.fernandomartinez.mx/post-sitemap.xml | 200 | 46 |
 | https://www.fernandomartinez.mx/page-sitemap.xml | 200 | 13 |
 | https://www.fernandomartinez.mx/uicore-cd-sitemap.xml | 200 | 2 |
 | https://www.fernandomartinez.mx/category-sitemap.xml | 200 | 9 |
@@ -133,6 +133,8 @@
 | ok | /blog/credito-automotriz-en-linea-disrupcion-venta-de-autos// | variante con diagonal | 0 | /blog/credito-automotriz-en-linea-disrupcion-venta-de-autos// |
 | ok | /blog/deberias-ofrecer-wi-fi-gratis-en-tu-negocio/ | sitemap | 0 | /blog/deberias-ofrecer-wi-fi-gratis-en-tu-negocio/ |
 | ok | /blog/deberias-ofrecer-wi-fi-gratis-en-tu-negocio// | variante con diagonal | 0 | /blog/deberias-ofrecer-wi-fi-gratis-en-tu-negocio// |
+| ok | /blog/ejemplos-de-inteligencia-artificial-en-empresas/ | sitemap | 0 | /blog/ejemplos-de-inteligencia-artificial-en-empresas/ |
+| ok | /blog/ejemplos-de-inteligencia-artificial-en-empresas// | variante con diagonal | 0 | /blog/ejemplos-de-inteligencia-artificial-en-empresas// |
 | ok | /blog/el-uso-de-las-redes-sociales-lo-definen-los-usuarios/ | sitemap | 0 | /blog/el-uso-de-las-redes-sociales-lo-definen-los-usuarios/ |
 | ok | /blog/el-uso-de-las-redes-sociales-lo-definen-los-usuarios// | variante con diagonal | 0 | /blog/el-uso-de-las-redes-sociales-lo-definen-los-usuarios// |
 | ok | /blog/en-contra-de-la-tolerancia/ | sitemap | 0 | /blog/en-contra-de-la-tolerancia/ |
@@ -436,6 +438,7 @@
 | ok | /index.php/blog/crear-lealtad-a-tu-marca-no-se-logra-solo-con-comunicacion/ | variante index.php | 1 | /blog/crear-lealtad-a-tu-marca-no-se-logra-solo-con-comunicacion/ |
 | ok | /index.php/blog/credito-automotriz-en-linea-disrupcion-venta-de-autos/ | variante index.php | 1 | /blog/credito-automotriz-en-linea-disrupcion-venta-de-autos/ |
 | ok | /index.php/blog/deberias-ofrecer-wi-fi-gratis-en-tu-negocio/ | variante index.php | 1 | /blog/deberias-ofrecer-wi-fi-gratis-en-tu-negocio/ |
+| ok | /index.php/blog/ejemplos-de-inteligencia-artificial-en-empresas/ | variante index.php | 1 | /blog/ejemplos-de-inteligencia-artificial-en-empresas/ |
 | ok | /index.php/blog/el-uso-de-las-redes-sociales-lo-definen-los-usuarios/ | variante index.php | 1 | /blog/el-uso-de-las-redes-sociales-lo-definen-los-usuarios/ |
 | ok | /index.php/blog/en-contra-de-la-tolerancia/ | variante index.php | 1 | /blog/en-contra-de-la-tolerancia/ |
 | ok | /index.php/blog/entre-aportar-al-teleton-y-el-odio-a-televisa/ | variante index.php | 1 | /blog/entre-aportar-al-teleton-y-el-odio-a-televisa/ |
