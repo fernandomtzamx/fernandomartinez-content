@@ -1,7 +1,7 @@
 # Prueba de redirecciones: Apache local con migracion/redirecciones.htaccess, destinos en https://www.fernandomartinez.mx
 
-- URLs viejas probadas: **616**
-- Correctas (301 a una página que responde 200, o URL que se conserva igual): **615**
+- URLs viejas probadas: **619**
+- Correctas (301 a una página que responde 200, o URL que se conserva igual): **618**
 - Para revisar: **1**
 - Sin equivalente o con error: **0**
 
@@ -16,7 +16,7 @@
 | https://www.fernandomartinez.mx/index.php?option=com_xmap&view=xml&id=1 | 200 | 0 |
 | https://www.fernandomartinez.mx/component/xmap/?view=xml&id=1 | 404 | 0 |
 | https://www.fernandomartinez.mx/index.php?option=com_jmap&view=sitemap&format=xml | 200 | 0 |
-| https://www.fernandomartinez.mx/post-sitemap.xml | 200 | 47 |
+| https://www.fernandomartinez.mx/post-sitemap.xml | 200 | 48 |
 | https://www.fernandomartinez.mx/page-sitemap.xml | 200 | 13 |
 | https://www.fernandomartinez.mx/uicore-cd-sitemap.xml | 200 | 2 |
 | https://www.fernandomartinez.mx/category-sitemap.xml | 200 | 9 |
@@ -183,6 +183,8 @@
 | ok | /blog/que-es-el-internet-de-las-cosas-iot-internet-of-things// | variante con diagonal | 0 | /blog/que-es-el-internet-de-las-cosas-iot-internet-of-things// |
 | ok | /blog/que-es-martech/ | sitemap | 0 | /blog/que-es-martech/ |
 | ok | /blog/que-es-martech// | variante con diagonal | 0 | /blog/que-es-martech// |
+| ok | /blog/que-es-rag-inteligencia-artificial/ | sitemap | 0 | /blog/que-es-rag-inteligencia-artificial/ |
+| ok | /blog/que-es-rag-inteligencia-artificial// | variante con diagonal | 0 | /blog/que-es-rag-inteligencia-artificial// |
 | ok | /blog/reducir-tiempo-carga-sitio-web-joomla/ | sitemap | 0 | /blog/reducir-tiempo-carga-sitio-web-joomla/ |
 | ok | /blog/reducir-tiempo-carga-sitio-web-joomla// | variante con diagonal | 0 | /blog/reducir-tiempo-carga-sitio-web-joomla// |
 | ok | /blog/seo-geo-aeo-diferencias/ | sitemap | 0 | /blog/seo-geo-aeo-diferencias/ |
@@ -465,6 +467,7 @@
 | ok | /index.php/blog/que-es-el-inbound-marketing/ | variante index.php | 1 | /blog/que-es-el-inbound-marketing/ |
 | ok | /index.php/blog/que-es-el-internet-de-las-cosas-iot-internet-of-things/ | variante index.php | 1 | /blog/que-es-el-internet-de-las-cosas-iot-internet-of-things/ |
 | ok | /index.php/blog/que-es-martech/ | variante index.php | 1 | /blog/que-es-martech/ |
+| ok | /index.php/blog/que-es-rag-inteligencia-artificial/ | variante index.php | 1 | /blog/que-es-rag-inteligencia-artificial/ |
 | ok | /index.php/blog/reducir-tiempo-carga-sitio-web-joomla/ | variante index.php | 1 | /blog/reducir-tiempo-carga-sitio-web-joomla/ |
 | ok | /index.php/blog/seo-geo-aeo-diferencias/ | variante index.php | 1 | /blog/seo-geo-aeo-diferencias/ |
 | ok | /index.php/blog/trafico-seo-no-paga-la-nomina/ | variante index.php | 1 | /blog/trafico-seo-no-paga-la-nomina/ |
