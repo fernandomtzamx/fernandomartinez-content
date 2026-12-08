@@ -18,7 +18,7 @@ Publicadas antes de este calendario (21 oct a 18 nov 2026): entradas 47 a 52 de 
 | 2026-12-02 | miércoles | Ejemplos de inteligencia artificial en empresas mexicanas | ejemplos-de-inteligencia-artificial-en-empresas | ejemplos de inteligencia artificial en empresas | ia-y-tecnologia | publicado |
 | 2026-12-04 | viernes | Automatización de procesos con inteligencia artificial: guía para empresas | automatizacion-de-procesos-con-inteligencia-artificial | automatización de procesos con ia | ia-y-tecnologia | publicado |
 | 2026-12-07 | lunes | Qué es RAG en inteligencia artificial y para qué sirve | que-es-rag-inteligencia-artificial | qué es rag | ia-y-tecnologia | publicado |
-| 2026-12-09 | miércoles | Cómo evaluar un agente de IA antes de comprarlo | como-evaluar-un-agente-de-ia | evaluar agente de ia | ia-y-tecnologia | por-escribir |
+| 2026-12-09 | miércoles | Cómo evaluar un agente de IA antes de comprarlo | como-evaluar-un-agente-de-ia | evaluar agente de ia | ia-y-tecnologia | publicado |
 | 2026-12-11 | viernes | Modelos de IA de código abierto vs. cerrados: diferencias para empresas | modelos-de-ia-codigo-abierto-vs-cerrados | modelos de ia de código abierto | ia-y-tecnologia | por-escribir |
 | 2026-12-14 | lunes | Cómo medir el ROI de un proyecto de inteligencia artificial | como-medir-el-roi-de-la-inteligencia-artificial | roi de la inteligencia artificial | ia-y-tecnologia | por-escribir |
 | 2026-12-16 | miércoles | Chatbot con inteligencia artificial para atención al cliente: cuándo sí conviene | chatbot-con-ia-para-atencion-al-cliente | chatbot con ia para atención al cliente | ia-y-tecnologia | por-escribir |
