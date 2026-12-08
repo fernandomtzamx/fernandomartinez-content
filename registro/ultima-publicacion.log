@@ -1,13 +1,13 @@
-fecha: 2026-12-06T13:32:25Z
-commit: 57cfbaa283dfdddd29e39561d2e3da3910f36766
+fecha: 2026-12-08T13:32:04Z
+commit: d0718c8214b9b41cd19ea5b792c0e11d48a3b37c
 evento: push
 publicar: success | setup: skipped | verificar: failure
-run: https://github.com/fernandomtzamx/fernandomartinez-content/actions/runs/47655419524
+run: https://github.com/fernandomtzamx/fernandomartinez-content/actions/runs/48070928352
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Plan: publicar='content/blog/60-que-es-rag-inteligencia-artificial.md ' setup='' verificar='1' info=''
+Plan: publicar='content/blog/61-como-evaluar-un-agente-de-ia.md ' setup='' verificar='1' info=''
 ok    content/blog/12-teleton.md: 499 palabras, 1 fuentes
 ok    content/blog/13-5-pilares.md: 563 palabras, 0 fuentes
 ok    content/blog/14-que-es-inbound.md: 471 palabras, 0 fuentes
@@ -59,6 +59,7 @@ ok    content/blog/58-ejemplos-de-inteligencia-artificial-en-empresas.md: 1592 p
 ok    content/blog/59-automatizacion-de-procesos-con-inteligencia-artificial.md: 1584 palabras, 6 fuentes
 ok    content/blog/6-lealtad.md: 455 palabras, 0 fuentes
 ok    content/blog/60-que-es-rag-inteligencia-artificial.md: 1485 palabras, 3 fuentes
+ok    content/blog/61-como-evaluar-un-agente-de-ia.md: 1457 palabras, 6 fuentes
 ok    content/blog/7-manifiesto.md: 892 palabras, 0 fuentes
 ok    content/blog/9-tolerancia.md: 433 palabras, 0 fuentes
       ! corta (433 palabras)
@@ -79,26 +80,25 @@ ok    content/recursos/sumome.md: 161 palabras, 0 fuentes
 ok    content/recursos/twitter-summary-card.md: 197 palabras, 1 fuentes
 ok    content/recursos/website-preloader.md: 222 palabras, 1 fuentes
 
-64 archivos, 0 con errores
+65 archivos, 0 con errores
 Endpoint: https://fernandomartinez.mx/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: qué es rag
-  + etiqueta creada: RAG
-  + etiqueta creada: LLM
-  + etiqueta creada: fine-tuning
-  + etiqueta creada: base de conocimiento
-  + imagen subida: que-es-rag-inteligencia-artificial.png (id 790)
-content/blog/60-que-es-rag-inteligencia-artificial.md: post creada (future) id=791 https://www.fernandomartinez.mx/?p=791
-  seo: Qué es RAG en IA y para qué sirve | Fernando Martínez
+  + etiqueta creada: evaluación
+  + etiqueta creada: proveedores de IA
+  + etiqueta creada: seguridad
+  + etiqueta creada: compras de tecnología
+  + imagen subida: como-evaluar-un-agente-de-ia.png (id 793)
+content/blog/61-como-evaluar-un-agente-de-ia.md: post creada (future) id=794 https://www.fernandomartinez.mx/?p=794
+  seo: Evaluar un agente de IA antes de comprarlo | Fernando Martínez
 
 - Imágenes que no tenían alt y se corrigieron: **0**
 
 ## HTML publicado
 
-- Páginas revisadas: **75**
-- Imágenes revisadas: **484**
+- Páginas revisadas: **76**
+- Imágenes revisadas: **492**
 - Sin alt: **0**
 ## Páginas publicadas
 
-Problemas en páginas o referidos: 6. Externos con error: 37
+Problemas en páginas o referidos: 6. Externos con error: 24
