@@ -1,13 +1,13 @@
-fecha: 2026-12-08T13:32:04Z
-commit: d0718c8214b9b41cd19ea5b792c0e11d48a3b37c
+fecha: 2026-12-10T13:31:58Z
+commit: 84cc252483ea6e13328fcafe56077bb90270d892
 evento: push
 publicar: success | setup: skipped | verificar: failure
-run: https://github.com/fernandomtzamx/fernandomartinez-content/actions/runs/48070928352
+run: https://github.com/fernandomtzamx/fernandomartinez-content/actions/runs/48557046670
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Plan: publicar='content/blog/61-como-evaluar-un-agente-de-ia.md ' setup='' verificar='1' info=''
+Plan: publicar='content/blog/62-modelos-de-ia-codigo-abierto-vs-cerrados.md ' setup='' verificar='1' info=''
 ok    content/blog/12-teleton.md: 499 palabras, 1 fuentes
 ok    content/blog/13-5-pilares.md: 563 palabras, 0 fuentes
 ok    content/blog/14-que-es-inbound.md: 471 palabras, 0 fuentes
@@ -60,6 +60,7 @@ ok    content/blog/59-automatizacion-de-procesos-con-inteligencia-artificial.md:
 ok    content/blog/6-lealtad.md: 455 palabras, 0 fuentes
 ok    content/blog/60-que-es-rag-inteligencia-artificial.md: 1485 palabras, 3 fuentes
 ok    content/blog/61-como-evaluar-un-agente-de-ia.md: 1457 palabras, 6 fuentes
+ok    content/blog/62-modelos-de-ia-codigo-abierto-vs-cerrados.md: 1511 palabras, 7 fuentes
 ok    content/blog/7-manifiesto.md: 892 palabras, 0 fuentes
 ok    content/blog/9-tolerancia.md: 433 palabras, 0 fuentes
       ! corta (433 palabras)
@@ -80,25 +81,25 @@ ok    content/recursos/sumome.md: 161 palabras, 0 fuentes
 ok    content/recursos/twitter-summary-card.md: 197 palabras, 1 fuentes
 ok    content/recursos/website-preloader.md: 222 palabras, 1 fuentes
 
-65 archivos, 0 con errores
+66 archivos, 0 con errores
 Endpoint: https://fernandomartinez.mx/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: evaluación
-  + etiqueta creada: proveedores de IA
-  + etiqueta creada: seguridad
-  + etiqueta creada: compras de tecnología
-  + imagen subida: como-evaluar-un-agente-de-ia.png (id 793)
-content/blog/61-como-evaluar-un-agente-de-ia.md: post creada (future) id=794 https://www.fernandomartinez.mx/?p=794
-  seo: Evaluar un agente de IA antes de comprarlo | Fernando Martínez
+  + etiqueta creada: modelos de IA
+  + etiqueta creada: código abierto
+  + etiqueta creada: open weights
+  + etiqueta creada: costos de IA
+  + imagen subida: modelos-de-ia-codigo-abierto-vs-cerrados.png (id 796)
+content/blog/62-modelos-de-ia-codigo-abierto-vs-cerrados.md: post creada (future) id=797 https://www.fernandomartinez.mx/?p=797
+  seo: Modelos de IA de código abierto o cerrados | Fernando Martínez
 
 - Imágenes que no tenían alt y se corrigieron: **0**
 
 ## HTML publicado
 
-- Páginas revisadas: **76**
-- Imágenes revisadas: **492**
+- Páginas revisadas: **77**
+- Imágenes revisadas: **500**
 - Sin alt: **0**
 ## Páginas publicadas
 
-Problemas en páginas o referidos: 6. Externos con error: 24
+Problemas en páginas o referidos: 6. Externos con error: 27
