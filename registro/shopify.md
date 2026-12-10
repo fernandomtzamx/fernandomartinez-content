@@ -1,16 +1,16 @@
 # Enlace de afiliado de Shopify
 
 - **Máscara (enlace de afiliado):** https://shopify.pxf.io/prueba-gratis-shop
-- **Destino final:** https://www.shopify.com/mx/prueba-gratis?irclickid=XodwZxSQTxyZW9UTt1R9AxuDUkrR8gxGIVBPw00&irgwc=1&partner=2878770&affpt=excluded&utm_channel=affiliates&utm_source=2878770-impact&utm_medium=cpa&iradid=1061744
+- **Destino final:** https://www.shopify.com/mx/prueba-gratis?irclickid=z98SfpSmHxyZTZG1ymy8qRGdUkrW2axogXFn300&irgwc=1&partner=2878770&affpt=excluded&utm_channel=affiliates&utm_source=2878770-impact&utm_medium=cpa&iradid=1061744
 
 ## Saltos
 
 | HTTP | URL | Redirige a |
 |---|---|---|
-| 302 | https://shopify.pxf.io/prueba-gratis-shop | https://www.ojrq.net/p/?return=https%3A%2F%2Fshopify.pxf.io%2Fc%2F2878770%2F1061744%2F13624%3Fu%3Dhttps%253A%252F%252Fwww.shopify.com%252Fmx%252Fprueba-gratis%26svlink%3D7021425%26level%3D1&cid=13624&tpsync=yes&auth=5b6302c232c5c856 |
-| 302 | https://www.ojrq.net/p/?return=https%3A%2F%2Fshopify.pxf.io%2Fc%2F2878770%2F1061744%2F13624%3Fu%3Dhttps%253A%252F%252Fwww.shopify.com%252Fmx%252Fprueba-gratis%26svlink%3D7021425%26level%3D1&cid=13624&tpsync=yes&auth=5b6302c232c5c856 | https://shopify.pxf.io/c/2878770/1061744/13624?u=https%3A%2F%2Fwww.shopify.com%2Fmx%2Fprueba-gratis&svlink=7021425&level=1&brwsr=e9354c41-f30b-11f1-af48-b9459f5c189b&brwsrsig=1Hu0iOxiRyTlTLM0ecS1d0C8zXqX-d |
-| 301 | https://shopify.pxf.io/c/2878770/1061744/13624?u=https%3A%2F%2Fwww.shopify.com%2Fmx%2Fprueba-gratis&svlink=7021425&level=1&brwsr=e9354c41-f30b-11f1-af48-b9459f5c189b&brwsrsig=1Hu0iOxiRyTlTLM0ecS1d0C8zXqX-d | https://www.shopify.com/mx/prueba-gratis?irclickid=XodwZxSQTxyZW9UTt1R9AxuDUkrR8gxGIVBPw00&irgwc=1&partner=2878770&affpt=excluded&utm_channel=affiliates&utm_source=2878770-impact&utm_medium=cpa&iradid=1061744 |
-| 200 | https://www.shopify.com/mx/prueba-gratis?irclickid=XodwZxSQTxyZW9UTt1R9AxuDUkrR8gxGIVBPw00&irgwc=1&partner=2878770&affpt=excluded&utm_channel=affiliates&utm_source=2878770-impact&utm_medium=cpa&iradid=1061744 |  |
+| 302 | https://shopify.pxf.io/prueba-gratis-shop | https://www.ojrq.net/p/?return=https%3A%2F%2Fshopify.pxf.io%2Fc%2F2878770%2F1061744%2F13624%3Fu%3Dhttps%253A%252F%252Fwww.shopify.com%252Fmx%252Fprueba-gratis%26svlink%3D7021425%26level%3D1&cid=13624&tpsync=yes&auth=5b6542b1806d4c9f |
+| 302 | https://www.ojrq.net/p/?return=https%3A%2F%2Fshopify.pxf.io%2Fc%2F2878770%2F1061744%2F13624%3Fu%3Dhttps%253A%252F%252Fwww.shopify.com%252Fmx%252Fprueba-gratis%26svlink%3D7021425%26level%3D1&cid=13624&tpsync=yes&auth=5b6542b1806d4c9f | https://shopify.pxf.io/c/2878770/1061744/13624?u=https%3A%2F%2Fwww.shopify.com%2Fmx%2Fprueba-gratis&svlink=7021425&level=1&brwsr=3f78fda1-f49e-11f1-bc5a-51d27e2796b5&brwsrsig=UpIQUCTWUSDyTAbTpyTs9XwC29CSdQ |
+| 301 | https://shopify.pxf.io/c/2878770/1061744/13624?u=https%3A%2F%2Fwww.shopify.com%2Fmx%2Fprueba-gratis&svlink=7021425&level=1&brwsr=3f78fda1-f49e-11f1-bc5a-51d27e2796b5&brwsrsig=UpIQUCTWUSDyTAbTpyTs9XwC29CSdQ | https://www.shopify.com/mx/prueba-gratis?irclickid=z98SfpSmHxyZTZG1ymy8qRGdUkrW2axogXFn300&irgwc=1&partner=2878770&affpt=excluded&utm_channel=affiliates&utm_source=2878770-impact&utm_medium=cpa&iradid=1061744 |
+| 200 | https://www.shopify.com/mx/prueba-gratis?irclickid=z98SfpSmHxyZTZG1ymy8qRGdUkrW2axogXFn300&irgwc=1&partner=2878770&affpt=excluded&utm_channel=affiliates&utm_source=2878770-impact&utm_medium=cpa&iradid=1061744 |  |
 
 ## Comprobaciones
 
