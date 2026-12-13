@@ -1,13 +1,13 @@
-fecha: 2026-12-10T13:31:58Z
-commit: 84cc252483ea6e13328fcafe56077bb90270d892
+fecha: 2026-12-13T13:32:48Z
+commit: 84cd4dda4b86dfab6d616bd6deb2996e872100e8
 evento: push
 publicar: success | setup: skipped | verificar: failure
-run: https://github.com/fernandomtzamx/fernandomartinez-content/actions/runs/48557046670
+run: https://github.com/fernandomtzamx/fernandomartinez-content/actions/runs/49115775262
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Plan: publicar='content/blog/62-modelos-de-ia-codigo-abierto-vs-cerrados.md ' setup='' verificar='1' info=''
+Plan: publicar='content/blog/63-como-medir-el-roi-de-la-inteligencia-artificial.md ' setup='' verificar='1' info=''
 ok    content/blog/12-teleton.md: 499 palabras, 1 fuentes
 ok    content/blog/13-5-pilares.md: 563 palabras, 0 fuentes
 ok    content/blog/14-que-es-inbound.md: 471 palabras, 0 fuentes
@@ -61,6 +61,7 @@ ok    content/blog/6-lealtad.md: 455 palabras, 0 fuentes
 ok    content/blog/60-que-es-rag-inteligencia-artificial.md: 1485 palabras, 3 fuentes
 ok    content/blog/61-como-evaluar-un-agente-de-ia.md: 1457 palabras, 6 fuentes
 ok    content/blog/62-modelos-de-ia-codigo-abierto-vs-cerrados.md: 1511 palabras, 7 fuentes
+ok    content/blog/63-como-medir-el-roi-de-la-inteligencia-artificial.md: 1513 palabras, 10 fuentes
 ok    content/blog/7-manifiesto.md: 892 palabras, 0 fuentes
 ok    content/blog/9-tolerancia.md: 433 palabras, 0 fuentes
       ! corta (433 palabras)
@@ -81,25 +82,24 @@ ok    content/recursos/sumome.md: 161 palabras, 0 fuentes
 ok    content/recursos/twitter-summary-card.md: 197 palabras, 1 fuentes
 ok    content/recursos/website-preloader.md: 222 palabras, 1 fuentes
 
-66 archivos, 0 con errores
+67 archivos, 0 con errores
 Endpoint: https://fernandomartinez.mx/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: modelos de IA
-  + etiqueta creada: código abierto
-  + etiqueta creada: open weights
-  + etiqueta creada: costos de IA
-  + imagen subida: modelos-de-ia-codigo-abierto-vs-cerrados.png (id 796)
-content/blog/62-modelos-de-ia-codigo-abierto-vs-cerrados.md: post creada (future) id=797 https://www.fernandomartinez.mx/?p=797
-  seo: Modelos de IA de código abierto o cerrados | Fernando Martínez
+  + etiqueta creada: roi de la inteligencia artificial
+  + etiqueta creada: retorno de inversión
+  + etiqueta creada: presupuesto de IA
+  + imagen subida: como-medir-el-roi-de-la-inteligencia-artificial.png (id 799)
+content/blog/63-como-medir-el-roi-de-la-inteligencia-artificial.md: post creada (future) id=800 https://www.fernandomartinez.mx/?p=800
+  seo: ROI de la IA: cómo medirlo en tu empresa | Fernando Martínez
 
 - Imágenes que no tenían alt y se corrigieron: **0**
 
 ## HTML publicado
 
-- Páginas revisadas: **77**
-- Imágenes revisadas: **500**
+- Páginas revisadas: **78**
+- Imágenes revisadas: **507**
 - Sin alt: **0**
 ## Páginas publicadas
 
-Problemas en páginas o referidos: 6. Externos con error: 27
+Problemas en páginas o referidos: 6. Externos con error: 28
