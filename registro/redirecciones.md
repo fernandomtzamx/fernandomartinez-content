@@ -1,7 +1,7 @@
 # Prueba de redirecciones: Apache local con migracion/redirecciones.htaccess, destinos en https://www.fernandomartinez.mx
 
-- URLs viejas probadas: **622**
-- Correctas (301 a una página que responde 200, o URL que se conserva igual): **621**
+- URLs viejas probadas: **625**
+- Correctas (301 a una página que responde 200, o URL que se conserva igual): **624**
 - Para revisar: **1**
 - Sin equivalente o con error: **0**
 
@@ -16,7 +16,7 @@
 | https://www.fernandomartinez.mx/index.php?option=com_xmap&view=xml&id=1 | 200 | 0 |
 | https://www.fernandomartinez.mx/component/xmap/?view=xml&id=1 | 404 | 0 |
 | https://www.fernandomartinez.mx/index.php?option=com_jmap&view=sitemap&format=xml | 200 | 0 |
-| https://www.fernandomartinez.mx/post-sitemap.xml | 200 | 49 |
+| https://www.fernandomartinez.mx/post-sitemap.xml | 200 | 50 |
 | https://www.fernandomartinez.mx/page-sitemap.xml | 200 | 13 |
 | https://www.fernandomartinez.mx/uicore-cd-sitemap.xml | 200 | 2 |
 | https://www.fernandomartinez.mx/category-sitemap.xml | 200 | 9 |
@@ -163,6 +163,8 @@
 | ok | /blog/manifiesto-de-marketing-digital-de-fernando-martinez// | variante con diagonal | 0 | /blog/manifiesto-de-marketing-digital-de-fernando-martinez// |
 | ok | /blog/marketing-automotriz-en-los-juegos-olimpicos/ | sitemap | 0 | /blog/marketing-automotriz-en-los-juegos-olimpicos/ |
 | ok | /blog/marketing-automotriz-en-los-juegos-olimpicos// | variante con diagonal | 0 | /blog/marketing-automotriz-en-los-juegos-olimpicos// |
+| ok | /blog/modelos-de-ia-codigo-abierto-vs-cerrados/ | sitemap | 0 | /blog/modelos-de-ia-codigo-abierto-vs-cerrados/ |
+| ok | /blog/modelos-de-ia-codigo-abierto-vs-cerrados// | variante con diagonal | 0 | /blog/modelos-de-ia-codigo-abierto-vs-cerrados// |
 | ok | /blog/para-que-sirve-un-blog-en-mi-sitio-web/ | sitemap | 0 | /blog/para-que-sirve-un-blog-en-mi-sitio-web/ |
 | ok | /blog/para-que-sirve-un-blog-en-mi-sitio-web// | variante con diagonal | 0 | /blog/para-que-sirve-un-blog-en-mi-sitio-web// |
 | ok | /blog/physical-web-el-nuevo-paso-para-los-negocios/ | sitemap | 0 | /blog/physical-web-el-nuevo-paso-para-los-negocios/ |
@@ -459,6 +461,7 @@
 | ok | /index.php/blog/los-consumidores-tienen-el-control/ | variante index.php | 1 | /blog/los-consumidores-tienen-el-control/ |
 | ok | /index.php/blog/manifiesto-de-marketing-digital-de-fernando-martinez/ | variante index.php | 1 | /blog/manifiesto-de-marketing-digital-de-fernando-martinez/ |
 | ok | /index.php/blog/marketing-automotriz-en-los-juegos-olimpicos/ | variante index.php | 1 | /blog/marketing-automotriz-en-los-juegos-olimpicos/ |
+| ok | /index.php/blog/modelos-de-ia-codigo-abierto-vs-cerrados/ | variante index.php | 1 | /blog/modelos-de-ia-codigo-abierto-vs-cerrados/ |
 | ok | /index.php/blog/para-que-sirve-un-blog-en-mi-sitio-web/ | variante index.php | 1 | /blog/para-que-sirve-un-blog-en-mi-sitio-web/ |
 | ok | /index.php/blog/physical-web-el-nuevo-paso-para-los-negocios/ | variante index.php | 1 | /blog/physical-web-el-nuevo-paso-para-los-negocios/ |
 | ok | /index.php/blog/plantillas-administrador-joomla/ | variante index.php | 1 | /blog/plantillas-administrador-joomla/ |
