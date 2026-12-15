@@ -6,6 +6,6 @@
 
 ## HTML publicado
 
-- Páginas revisadas: **78**
-- Imágenes revisadas: **507**
+- Páginas revisadas: **79**
+- Imágenes revisadas: **514**
 - Sin alt: **0**
