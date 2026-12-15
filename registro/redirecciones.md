@@ -1,7 +1,7 @@
 # Prueba de redirecciones: Apache local con migracion/redirecciones.htaccess, destinos en https://www.fernandomartinez.mx
 
-- URLs viejas probadas: **625**
-- Correctas (301 a una página que responde 200, o URL que se conserva igual): **624**
+- URLs viejas probadas: **628**
+- Correctas (301 a una página que responde 200, o URL que se conserva igual): **627**
 - Para revisar: **1**
 - Sin equivalente o con error: **0**
 
@@ -16,7 +16,7 @@
 | https://www.fernandomartinez.mx/index.php?option=com_xmap&view=xml&id=1 | 200 | 0 |
 | https://www.fernandomartinez.mx/component/xmap/?view=xml&id=1 | 404 | 0 |
 | https://www.fernandomartinez.mx/index.php?option=com_jmap&view=sitemap&format=xml | 200 | 0 |
-| https://www.fernandomartinez.mx/post-sitemap.xml | 200 | 50 |
+| https://www.fernandomartinez.mx/post-sitemap.xml | 200 | 51 |
 | https://www.fernandomartinez.mx/page-sitemap.xml | 200 | 13 |
 | https://www.fernandomartinez.mx/uicore-cd-sitemap.xml | 200 | 2 |
 | https://www.fernandomartinez.mx/category-sitemap.xml | 200 | 9 |
@@ -131,6 +131,8 @@
 | ok | /blog/como-funciona-los-5-pilares-del-inbound-marketing// | variante con diagonal | 0 | /blog/como-funciona-los-5-pilares-del-inbound-marketing// |
 | ok | /blog/como-identificar-y-crear-mis-buyer-personas/ | sitemap | 0 | /blog/como-identificar-y-crear-mis-buyer-personas/ |
 | ok | /blog/como-identificar-y-crear-mis-buyer-personas// | variante con diagonal | 0 | /blog/como-identificar-y-crear-mis-buyer-personas// |
+| ok | /blog/como-medir-el-roi-de-la-inteligencia-artificial/ | sitemap | 0 | /blog/como-medir-el-roi-de-la-inteligencia-artificial/ |
+| ok | /blog/como-medir-el-roi-de-la-inteligencia-artificial// | variante con diagonal | 0 | /blog/como-medir-el-roi-de-la-inteligencia-artificial// |
 | ok | /blog/crear-lealtad-a-tu-marca-no-se-logra-solo-con-comunicacion/ | sitemap | 0 | /blog/crear-lealtad-a-tu-marca-no-se-logra-solo-con-comunicacion/ |
 | ok | /blog/crear-lealtad-a-tu-marca-no-se-logra-solo-con-comunicacion// | variante con diagonal | 0 | /blog/crear-lealtad-a-tu-marca-no-se-logra-solo-con-comunicacion// |
 | ok | /blog/credito-automotriz-en-linea-disrupcion-venta-de-autos/ | sitemap | 0 | /blog/credito-automotriz-en-linea-disrupcion-venta-de-autos/ |
@@ -445,6 +447,7 @@
 | ok | /index.php/blog/como-evaluar-un-agente-de-ia/ | variante index.php | 1 | /blog/como-evaluar-un-agente-de-ia/ |
 | ok | /index.php/blog/como-funciona-los-5-pilares-del-inbound-marketing/ | variante index.php | 1 | /blog/como-funciona-los-5-pilares-del-inbound-marketing/ |
 | ok | /index.php/blog/como-identificar-y-crear-mis-buyer-personas/ | variante index.php | 1 | /blog/como-identificar-y-crear-mis-buyer-personas/ |
+| ok | /index.php/blog/como-medir-el-roi-de-la-inteligencia-artificial/ | variante index.php | 1 | /blog/como-medir-el-roi-de-la-inteligencia-artificial/ |
 | ok | /index.php/blog/crear-lealtad-a-tu-marca-no-se-logra-solo-con-comunicacion/ | variante index.php | 1 | /blog/crear-lealtad-a-tu-marca-no-se-logra-solo-con-comunicacion/ |
 | ok | /index.php/blog/credito-automotriz-en-linea-disrupcion-venta-de-autos/ | variante index.php | 1 | /blog/credito-automotriz-en-linea-disrupcion-venta-de-autos/ |
 | ok | /index.php/blog/deberias-ofrecer-wi-fi-gratis-en-tu-negocio/ | variante index.php | 1 | /blog/deberias-ofrecer-wi-fi-gratis-en-tu-negocio/ |
