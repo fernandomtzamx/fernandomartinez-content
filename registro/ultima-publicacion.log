@@ -1,13 +1,13 @@
-fecha: 2026-12-17T13:25:55Z
-commit: be8e017d8398b365f7191deb5528e3aa8dd5056a
+fecha: 2026-12-20T13:27:09Z
+commit: 20ecc02a81eeba395432f0d74948a5e0cabf4260
 evento: push
-publicar: failure | setup: skipped | verificar: failure
-run: https://github.com/fernandomtzamx/fernandomartinez-content/actions/runs/50063420572
+publicar: success | setup: skipped | verificar: failure
+run: https://github.com/fernandomtzamx/fernandomartinez-content/actions/runs/50631004586
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Plan: publicar='content/blog/65-shadow-ai-que-es.md ' setup='' verificar='1' info=''
+Plan: publicar='content/blog/66-politica-de-uso-de-inteligencia-artificial-plantilla.md ' setup='' verificar='1' info=''
 ok    content/blog/12-teleton.md: 499 palabras, 1 fuentes
 ok    content/blog/13-5-pilares.md: 563 palabras, 0 fuentes
 ok    content/blog/14-que-es-inbound.md: 471 palabras, 0 fuentes
@@ -64,6 +64,7 @@ ok    content/blog/62-modelos-de-ia-codigo-abierto-vs-cerrados.md: 1511 palabras
 ok    content/blog/63-como-medir-el-roi-de-la-inteligencia-artificial.md: 1513 palabras, 10 fuentes
 ok    content/blog/64-chatbot-con-ia-para-atencion-al-cliente.md: 1534 palabras, 9 fuentes
 ok    content/blog/65-shadow-ai-que-es.md: 1584 palabras, 6 fuentes
+ok    content/blog/66-politica-de-uso-de-inteligencia-artificial-plantilla.md: 1487 palabras, 5 fuentes
 ok    content/blog/7-manifiesto.md: 892 palabras, 0 fuentes
 ok    content/blog/9-tolerancia.md: 433 palabras, 0 fuentes
       ! corta (433 palabras)
@@ -84,26 +85,25 @@ ok    content/recursos/sumome.md: 161 palabras, 0 fuentes
 ok    content/recursos/twitter-summary-card.md: 197 palabras, 1 fuentes
 ok    content/recursos/website-preloader.md: 222 palabras, 1 fuentes
 
-69 archivos, 0 con errores
-Endpoint: https://fernandomartinez.mx/wp-json/ (HTTP 403)
-Métodos de autenticación anunciados: ninguno
-Servidor: cloudflare | via: - | cf-ray: sí
-  encabezado x-content-type-options: nosniff
-  encabezado x-frame-options: SAMEORIGIN
-  encabezado Cache-Control: private, no-cache, no-store, must-revalidate, max-age=0
-  encabezado cf-edge-cache: no-cache
-  encabezado cf-cache-status: DYNAMIC
-Respuesta con credencial real: 403 None
-Respuesta con contraseña falsa: 403 None
-DIAGNÓSTICO: el encabezado SÍ llega; la credencial real es la que falla (usuario o contraseña).
-  File "/home/runner/work/fernandomartinez-content/fernandomartinez-content/scripts/check_alt.py", line 39, in <module>
-    for c in wp.req("GET", "categories", params={"per_page": 100}):
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/fernandomartinez-content/fernandomartinez-content/scripts/publish.py", line 95, in req
-    raise RuntimeError(f"{method} {path} -> {r.status_code}: {r.text[:300]}")
-RuntimeError: GET categories -> 403: {
-	"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
-}
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 978, in json
-    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
-requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+70 archivos, 0 con errores
+Endpoint: https://fernandomartinez.mx/wp-json/ (HTTP 200)
+Métodos de autenticación anunciados: application-passwords
+Conectado como soporte (roles: administrator)
+  + etiqueta creada: política de IA
+  + etiqueta creada: gobierno de IA
+  + etiqueta creada: plantilla
+  + etiqueta creada: seguridad de la información
+  + imagen subida: politica-de-uso-de-inteligencia-artificial-plantilla.png (id 805)
+content/blog/66-politica-de-uso-de-inteligencia-artificial-plantilla.md: post creada (future) id=806 https://www.fernandomartinez.mx/?p=806
+  seo: Política de uso de IA: plantilla gratis | Fernando Martínez
+
+- Imágenes que no tenían alt y se corrigieron: **0**
+
+## HTML publicado
+
+- Páginas revisadas: **81**
+- Imágenes revisadas: **521**
+- Sin alt: **0**
+## Páginas publicadas
+
+Problemas en páginas o referidos: 7. Externos con error: 39
