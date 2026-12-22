@@ -1,7 +1,7 @@
 # Prueba de redirecciones: Apache local con migracion/redirecciones.htaccess, destinos en https://www.fernandomartinez.mx
 
-- URLs viejas probadas: **628**
-- Correctas (301 a una página que responde 200, o URL que se conserva igual): **627**
+- URLs viejas probadas: **634**
+- Correctas (301 a una página que responde 200, o URL que se conserva igual): **633**
 - Para revisar: **1**
 - Sin equivalente o con error: **0**
 
@@ -16,7 +16,7 @@
 | https://www.fernandomartinez.mx/index.php?option=com_xmap&view=xml&id=1 | 200 | 0 |
 | https://www.fernandomartinez.mx/component/xmap/?view=xml&id=1 | 404 | 0 |
 | https://www.fernandomartinez.mx/index.php?option=com_jmap&view=sitemap&format=xml | 200 | 0 |
-| https://www.fernandomartinez.mx/post-sitemap.xml | 200 | 51 |
+| https://www.fernandomartinez.mx/post-sitemap.xml | 200 | 53 |
 | https://www.fernandomartinez.mx/page-sitemap.xml | 200 | 13 |
 | https://www.fernandomartinez.mx/uicore-cd-sitemap.xml | 200 | 2 |
 | https://www.fernandomartinez.mx/category-sitemap.xml | 200 | 9 |
@@ -117,6 +117,8 @@
 | ok | /blog/calidad-de-datos-para-inteligencia-artificial// | variante con diagonal | 0 | /blog/calidad-de-datos-para-inteligencia-artificial// |
 | ok | /blog/casos-de-uso-de-inteligencia-artificial-en-empresas/ | sitemap | 0 | /blog/casos-de-uso-de-inteligencia-artificial-en-empresas/ |
 | ok | /blog/casos-de-uso-de-inteligencia-artificial-en-empresas// | variante con diagonal | 0 | /blog/casos-de-uso-de-inteligencia-artificial-en-empresas// |
+| ok | /blog/chatbot-con-ia-para-atencion-al-cliente/ | sitemap | 0 | /blog/chatbot-con-ia-para-atencion-al-cliente/ |
+| ok | /blog/chatbot-con-ia-para-atencion-al-cliente// | variante con diagonal | 0 | /blog/chatbot-con-ia-para-atencion-al-cliente// |
 | ok | /blog/como-abrir-una-tienda-en-linea-en-mexico-con-shopify/ | sitemap | 0 | /blog/como-abrir-una-tienda-en-linea-en-mexico-con-shopify/ |
 | ok | /blog/como-abrir-una-tienda-en-linea-en-mexico-con-shopify// | variante con diagonal | 0 | /blog/como-abrir-una-tienda-en-linea-en-mexico-con-shopify// |
 | ok | /blog/como-aprovechar-instagram-stories-en-tu-marketing/ | sitemap | 0 | /blog/como-aprovechar-instagram-stories-en-tu-marketing/ |
@@ -175,6 +177,8 @@
 | ok | /blog/plantillas-administrador-joomla// | variante con diagonal | 0 | /blog/plantillas-administrador-joomla// |
 | ok | /blog/podcasts-para-directores-de-tecnologia/ | sitemap | 0 | /blog/podcasts-para-directores-de-tecnologia/ |
 | ok | /blog/podcasts-para-directores-de-tecnologia// | variante con diagonal | 0 | /blog/podcasts-para-directores-de-tecnologia// |
+| ok | /blog/politica-de-uso-de-inteligencia-artificial-plantilla/ | sitemap | 0 | /blog/politica-de-uso-de-inteligencia-artificial-plantilla/ |
+| ok | /blog/politica-de-uso-de-inteligencia-artificial-plantilla// | variante con diagonal | 0 | /blog/politica-de-uso-de-inteligencia-artificial-plantilla// |
 | ok | /blog/por-que-deberias-considerar-el-inbound-marketing/ | sitemap | 0 | /blog/por-que-deberias-considerar-el-inbound-marketing/ |
 | ok | /blog/por-que-deberias-considerar-el-inbound-marketing// | variante con diagonal | 0 | /blog/por-que-deberias-considerar-el-inbound-marketing// |
 | ok | /blog/por-que-los-pilotos-de-ia-no-llegan-a-produccion/ | sitemap | 0 | /blog/por-que-los-pilotos-de-ia-no-llegan-a-produccion/ |
@@ -440,6 +444,7 @@
 | ok | /index.php/blog/automatizacion-de-procesos-con-inteligencia-artificial/ | variante index.php | 1 | /blog/automatizacion-de-procesos-con-inteligencia-artificial/ |
 | ok | /index.php/blog/calidad-de-datos-para-inteligencia-artificial/ | variante index.php | 1 | /blog/calidad-de-datos-para-inteligencia-artificial/ |
 | ok | /index.php/blog/casos-de-uso-de-inteligencia-artificial-en-empresas/ | variante index.php | 1 | /blog/casos-de-uso-de-inteligencia-artificial-en-empresas/ |
+| ok | /index.php/blog/chatbot-con-ia-para-atencion-al-cliente/ | variante index.php | 1 | /blog/chatbot-con-ia-para-atencion-al-cliente/ |
 | ok | /index.php/blog/como-abrir-una-tienda-en-linea-en-mexico-con-shopify/ | variante index.php | 1 | /blog/como-abrir-una-tienda-en-linea-en-mexico-con-shopify/ |
 | ok | /index.php/blog/como-aprovechar-instagram-stories-en-tu-marketing/ | variante index.php | 1 | /blog/como-aprovechar-instagram-stories-en-tu-marketing/ |
 | ok | /index.php/blog/como-crear-un-plan-de-compensacion-para-tu-equipo-de-ventas/ | variante index.php | 1 | /blog/como-crear-un-plan-de-compensacion-para-tu-equipo-de-ventas/ |
@@ -469,6 +474,7 @@
 | ok | /index.php/blog/physical-web-el-nuevo-paso-para-los-negocios/ | variante index.php | 1 | /blog/physical-web-el-nuevo-paso-para-los-negocios/ |
 | ok | /index.php/blog/plantillas-administrador-joomla/ | variante index.php | 1 | /blog/plantillas-administrador-joomla/ |
 | ok | /index.php/blog/podcasts-para-directores-de-tecnologia/ | variante index.php | 1 | /blog/podcasts-para-directores-de-tecnologia/ |
+| ok | /index.php/blog/politica-de-uso-de-inteligencia-artificial-plantilla/ | variante index.php | 1 | /blog/politica-de-uso-de-inteligencia-artificial-plantilla/ |
 | ok | /index.php/blog/por-que-deberias-considerar-el-inbound-marketing/ | variante index.php | 1 | /blog/por-que-deberias-considerar-el-inbound-marketing/ |
 | ok | /index.php/blog/por-que-los-pilotos-de-ia-no-llegan-a-produccion/ | variante index.php | 1 | /blog/por-que-los-pilotos-de-ia-no-llegan-a-produccion/ |
 | ok | /index.php/blog/posicionamiento-web-seo-geo/ | variante index.php | 1 | /blog/posicionamiento-web-seo-geo/ |
