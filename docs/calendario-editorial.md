@@ -24,7 +24,7 @@ Publicadas antes de este calendario (21 oct a 18 nov 2026): entradas 47 a 52 de 
 | 2026-12-16 | miércoles | Chatbot con inteligencia artificial para atención al cliente: cuándo sí conviene | chatbot-con-ia-para-atencion-al-cliente | chatbot con ia para atención al cliente | ia-y-tecnologia | publicado |
 | 2026-12-18 | viernes | Shadow AI: qué es y cómo controlarlo en tu empresa | shadow-ai-que-es | shadow ai | ia-y-tecnologia | publicado |
 | 2026-12-21 | lunes | Política de uso de inteligencia artificial para empresas (plantilla) | politica-de-uso-de-inteligencia-artificial-plantilla | política de uso de inteligencia artificial | ia-y-tecnologia | publicado |
-| 2026-12-23 | miércoles | Cómo preparar tu sitio web para el Buen Fin y picos de tráfico | preparar-sitio-web-para-picos-de-trafico | preparar sitio web para picos de tráfico | desarrollo-web | por-escribir |
+| 2026-12-23 | miércoles | Cómo preparar tu sitio web para el Buen Fin y picos de tráfico | preparar-sitio-web-para-picos-de-trafico | preparar sitio web para picos de tráfico | desarrollo-web | publicado |
 | 2026-12-28 | lunes | Presupuesto de TI 2027: cómo armarlo y en qué invertir | presupuesto-de-ti-2027 | presupuesto de ti | ventas-y-liderazgo | por-escribir |
 | 2026-12-30 | miércoles | Cómo elegir un proveedor de inteligencia artificial: preguntas clave | como-elegir-proveedor-de-inteligencia-artificial | proveedor de inteligencia artificial | ia-y-tecnologia | por-escribir |
 | 2027-01-04 | lunes | Deuda técnica: qué es, cómo medirla y cómo reducirla | deuda-tecnica-que-es | deuda técnica | desarrollo-web | por-escribir |
