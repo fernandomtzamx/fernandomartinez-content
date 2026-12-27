@@ -1,7 +1,7 @@
 # Prueba de redirecciones: Apache local con migracion/redirecciones.htaccess, destinos en https://www.fernandomartinez.mx
 
-- URLs viejas probadas: **634**
-- Correctas (301 a una página que responde 200, o URL que se conserva igual): **633**
+- URLs viejas probadas: **637**
+- Correctas (301 a una página que responde 200, o URL que se conserva igual): **636**
 - Para revisar: **1**
 - Sin equivalente o con error: **0**
 
@@ -16,7 +16,7 @@
 | https://www.fernandomartinez.mx/index.php?option=com_xmap&view=xml&id=1 | 200 | 0 |
 | https://www.fernandomartinez.mx/component/xmap/?view=xml&id=1 | 404 | 0 |
 | https://www.fernandomartinez.mx/index.php?option=com_jmap&view=sitemap&format=xml | 200 | 0 |
-| https://www.fernandomartinez.mx/post-sitemap.xml | 200 | 53 |
+| https://www.fernandomartinez.mx/post-sitemap.xml | 200 | 54 |
 | https://www.fernandomartinez.mx/page-sitemap.xml | 200 | 13 |
 | https://www.fernandomartinez.mx/uicore-cd-sitemap.xml | 200 | 2 |
 | https://www.fernandomartinez.mx/category-sitemap.xml | 200 | 9 |
@@ -185,6 +185,8 @@
 | ok | /blog/por-que-los-pilotos-de-ia-no-llegan-a-produccion// | variante con diagonal | 0 | /blog/por-que-los-pilotos-de-ia-no-llegan-a-produccion// |
 | ok | /blog/posicionamiento-web-seo-geo/ | sitemap | 0 | /blog/posicionamiento-web-seo-geo/ |
 | ok | /blog/posicionamiento-web-seo-geo// | variante con diagonal | 0 | /blog/posicionamiento-web-seo-geo// |
+| ok | /blog/preparar-sitio-web-para-picos-de-trafico/ | sitemap | 0 | /blog/preparar-sitio-web-para-picos-de-trafico/ |
+| ok | /blog/preparar-sitio-web-para-picos-de-trafico// | variante con diagonal | 0 | /blog/preparar-sitio-web-para-picos-de-trafico// |
 | ok | /blog/programar-con-ia-en-una-empresa-real/ | sitemap | 0 | /blog/programar-con-ia-en-una-empresa-real/ |
 | ok | /blog/programar-con-ia-en-una-empresa-real// | variante con diagonal | 0 | /blog/programar-con-ia-en-una-empresa-real// |
 | ok | /blog/que-es-el-inbound-marketing/ | sitemap | 0 | /blog/que-es-el-inbound-marketing/ |
@@ -478,6 +480,7 @@
 | ok | /index.php/blog/por-que-deberias-considerar-el-inbound-marketing/ | variante index.php | 1 | /blog/por-que-deberias-considerar-el-inbound-marketing/ |
 | ok | /index.php/blog/por-que-los-pilotos-de-ia-no-llegan-a-produccion/ | variante index.php | 1 | /blog/por-que-los-pilotos-de-ia-no-llegan-a-produccion/ |
 | ok | /index.php/blog/posicionamiento-web-seo-geo/ | variante index.php | 1 | /blog/posicionamiento-web-seo-geo/ |
+| ok | /index.php/blog/preparar-sitio-web-para-picos-de-trafico/ | variante index.php | 1 | /blog/preparar-sitio-web-para-picos-de-trafico/ |
 | ok | /index.php/blog/programar-con-ia-en-una-empresa-real/ | variante index.php | 1 | /blog/programar-con-ia-en-una-empresa-real/ |
 | ok | /index.php/blog/que-es-el-inbound-marketing/ | variante index.php | 1 | /blog/que-es-el-inbound-marketing/ |
 | ok | /index.php/blog/que-es-el-internet-de-las-cosas-iot-internet-of-things/ | variante index.php | 1 | /blog/que-es-el-internet-de-las-cosas-iot-internet-of-things/ |
