@@ -1,13 +1,13 @@
-fecha: 2026-12-22T13:27:51Z
-commit: 59422875088fc8b82e6386408b80cddbf40d8f0d
+fecha: 2026-12-27T13:26:49Z
+commit: f504c91bca406dec64e7d647c7087c27cf5f1c3a
 evento: push
 publicar: success | setup: skipped | verificar: failure
-run: https://github.com/fernandomtzamx/fernandomartinez-content/actions/runs/51069106489
+run: https://github.com/fernandomtzamx/fernandomartinez-content/actions/runs/52115291512
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Plan: publicar='content/blog/67-preparar-sitio-web-para-picos-de-trafico.md ' setup='' verificar='1' info=''
+Plan: publicar='content/blog/68-presupuesto-de-ti-2027.md ' setup='' verificar='1' info=''
 ok    content/blog/12-teleton.md: 499 palabras, 1 fuentes
 ok    content/blog/13-5-pilares.md: 563 palabras, 0 fuentes
 ok    content/blog/14-que-es-inbound.md: 471 palabras, 0 fuentes
@@ -66,6 +66,7 @@ ok    content/blog/64-chatbot-con-ia-para-atencion-al-cliente.md: 1534 palabras,
 ok    content/blog/65-shadow-ai-que-es.md: 1584 palabras, 6 fuentes
 ok    content/blog/66-politica-de-uso-de-inteligencia-artificial-plantilla.md: 1487 palabras, 5 fuentes
 ok    content/blog/67-preparar-sitio-web-para-picos-de-trafico.md: 1597 palabras, 6 fuentes
+ok    content/blog/68-presupuesto-de-ti-2027.md: 1319 palabras, 4 fuentes
 ok    content/blog/7-manifiesto.md: 892 palabras, 0 fuentes
 ok    content/blog/9-tolerancia.md: 433 palabras, 0 fuentes
       ! corta (433 palabras)
@@ -86,27 +87,25 @@ ok    content/recursos/sumome.md: 161 palabras, 0 fuentes
 ok    content/recursos/twitter-summary-card.md: 197 palabras, 1 fuentes
 ok    content/recursos/website-preloader.md: 222 palabras, 1 fuentes
 
-71 archivos, 0 con errores
+72 archivos, 0 con errores
 Endpoint: https://fernandomartinez.mx/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: Buen Fin
-  + etiqueta creada: Hot Sale
-  + etiqueta creada: comercio electrónico
-  + etiqueta creada: velocidad de carga
-  + etiqueta creada: pruebas de carga
-  + etiqueta creada: infraestructura
-  + imagen subida: preparar-sitio-web-para-picos-de-trafico.png (id 808)
-content/blog/67-preparar-sitio-web-para-picos-de-trafico.md: post creada (future) id=809 https://www.fernandomartinez.mx/?p=809
-  seo: Cómo preparar tu web para picos de tráfico | Fernando Martínez
+  + etiqueta creada: presupuesto de ti
+  + etiqueta creada: presupuesto 2027
+  + etiqueta creada: licencias de software
+  + etiqueta creada: costos de nube
+  + imagen subida: presupuesto-de-ti-2027.png (id 811)
+content/blog/68-presupuesto-de-ti-2027.md: post creada (future) id=812 https://www.fernandomartinez.mx/?p=812
+  seo: Presupuesto de TI 2027: cómo armarlo | Fernando Martínez
 
 - Imágenes que no tenían alt y se corrigieron: **0**
 
 ## HTML publicado
 
-- Páginas revisadas: **82**
-- Imágenes revisadas: **528**
+- Páginas revisadas: **83**
+- Imágenes revisadas: **536**
 - Sin alt: **0**
 ## Páginas publicadas
 
-Problemas en páginas o referidos: 7. Externos con error: 47
+Problemas en páginas o referidos: 7. Externos con error: 46
