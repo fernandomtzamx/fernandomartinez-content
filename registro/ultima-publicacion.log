@@ -1,13 +1,13 @@
-fecha: 2026-12-27T13:26:49Z
-commit: f504c91bca406dec64e7d647c7087c27cf5f1c3a
+fecha: 2026-12-29T13:28:07Z
+commit: e3b640fbc196d3f2a39897074355e3230811de43
 evento: push
 publicar: success | setup: skipped | verificar: failure
-run: https://github.com/fernandomtzamx/fernandomartinez-content/actions/runs/52115291512
+run: https://github.com/fernandomtzamx/fernandomartinez-content/actions/runs/52530444967
 ---
 WP_URL: presente
 WP_USER: presente
 WP_APP_PASSWORD: presente
-Plan: publicar='content/blog/68-presupuesto-de-ti-2027.md ' setup='' verificar='1' info=''
+Plan: publicar='content/blog/69-como-elegir-proveedor-de-inteligencia-artificial.md ' setup='' verificar='1' info=''
 ok    content/blog/12-teleton.md: 499 palabras, 1 fuentes
 ok    content/blog/13-5-pilares.md: 563 palabras, 0 fuentes
 ok    content/blog/14-que-es-inbound.md: 471 palabras, 0 fuentes
@@ -67,6 +67,7 @@ ok    content/blog/65-shadow-ai-que-es.md: 1584 palabras, 6 fuentes
 ok    content/blog/66-politica-de-uso-de-inteligencia-artificial-plantilla.md: 1487 palabras, 5 fuentes
 ok    content/blog/67-preparar-sitio-web-para-picos-de-trafico.md: 1597 palabras, 6 fuentes
 ok    content/blog/68-presupuesto-de-ti-2027.md: 1319 palabras, 4 fuentes
+ok    content/blog/69-como-elegir-proveedor-de-inteligencia-artificial.md: 1486 palabras, 4 fuentes
 ok    content/blog/7-manifiesto.md: 892 palabras, 0 fuentes
 ok    content/blog/9-tolerancia.md: 433 palabras, 0 fuentes
       ! corta (433 palabras)
@@ -87,25 +88,24 @@ ok    content/recursos/sumome.md: 161 palabras, 0 fuentes
 ok    content/recursos/twitter-summary-card.md: 197 palabras, 1 fuentes
 ok    content/recursos/website-preloader.md: 222 palabras, 1 fuentes
 
-72 archivos, 0 con errores
+73 archivos, 0 con errores
 Endpoint: https://fernandomartinez.mx/wp-json/ (HTTP 200)
 Métodos de autenticación anunciados: application-passwords
 Conectado como soporte (roles: administrator)
-  + etiqueta creada: presupuesto de ti
-  + etiqueta creada: presupuesto 2027
-  + etiqueta creada: licencias de software
-  + etiqueta creada: costos de nube
-  + imagen subida: presupuesto-de-ti-2027.png (id 811)
-content/blog/68-presupuesto-de-ti-2027.md: post creada (future) id=812 https://www.fernandomartinez.mx/?p=812
-  seo: Presupuesto de TI 2027: cómo armarlo | Fernando Martínez
+  + etiqueta creada: proveedor de inteligencia artificial
+  + etiqueta creada: seguridad de datos
+  + etiqueta creada: contratos de software
+  + imagen subida: como-elegir-proveedor-de-inteligencia-artificial.png (id 814)
+content/blog/69-como-elegir-proveedor-de-inteligencia-artificial.md: post creada (future) id=815 https://www.fernandomartinez.mx/?p=815
+  seo: Proveedor de IA: preguntas para elegirlo | Fernando Martínez
 
 - Imágenes que no tenían alt y se corrigieron: **0**
 
 ## HTML publicado
 
-- Páginas revisadas: **83**
-- Imágenes revisadas: **536**
+- Páginas revisadas: **84**
+- Imágenes revisadas: **544**
 - Sin alt: **0**
 ## Páginas publicadas
 
-Problemas en páginas o referidos: 7. Externos con error: 46
+Problemas en páginas o referidos: 7. Externos con error: 35
